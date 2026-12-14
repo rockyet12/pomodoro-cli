@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Pomodoro.Domain</RootNamespace>
+  </PropertyGroup>
+</Project>

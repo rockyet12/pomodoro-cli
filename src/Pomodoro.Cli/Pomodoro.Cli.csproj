@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Pomodoro.Cli</RootNamespace>
+    <AssemblyName>pomodoro</AssemblyName>
+
+    <!-- Empaquetado como herramienta global: dotnet tool install -g pomodoro-cli -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>pomodoro</ToolCommandName>
+    <PackageId>pomodoro-cli</PackageId>
+    <Version>1.0.0</Version>
+    <Description>Un Pomodoro mínimo para la terminal: sesiones de foco y descanso con barra de progreso, controles de teclado y códigos de salida para scripts.</Description>
+    <PackageTags>pomodoro;focus;timer;cli</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Pomodoro.Domain\Pomodoro.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- El README del repositorio viaja dentro del paquete del tool. -->
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Los tests ejercitan el parser de duraciones y el render sin lanzar procesos. -->
+    <InternalsVisibleTo Include="Pomodoro.Cli.Tests" />
+  </ItemGroup>
+
+</Project>

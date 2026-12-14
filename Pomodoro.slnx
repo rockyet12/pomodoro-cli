@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Pomodoro.Cli/Pomodoro.Cli.csproj" />
+    <Project Path="src/Pomodoro.Domain/Pomodoro.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Pomodoro.Cli.Tests/Pomodoro.Cli.Tests.csproj" />
+    <Project Path="tests/Pomodoro.Domain.Tests/Pomodoro.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
